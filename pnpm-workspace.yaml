@@ -33,15 +33,20 @@ overrides:
   axios@>=1.17.0 <1.20.0: '>=1.20.0'
   axios@>=1.7.0 <1.20.0: '>=1.20.0'
   brace-expansion@>=4.0.0 <5.0.9: '>=5.0.9'
+  # GHSA-ghv9-86vm-4v8m / GHSA-m6qr-m48x-3xhh / GHSA-w3gc-668g-rf8f (cross-spawn <7.1.1): dev-only via eslint.
+  cross-spawn: 7.1.2
+  # GHSA-4x64-245j-54h4 / GHSA-2xp8-p559-r942 / GHSA-9j36-46c5-8qff (css-what <8.1.0): dev-only via css-select.
+  css-what: 8.1.0
   # GHSA-8r9p-f939-6h3c, GHSA-q3jh-wrc6-jgq8 (header leak), GHSA-mrwp-f3q8-3g9p
   # (cross-realm sensitiveHeaders, patched in 1.16.2). Dev-only via n8n-workflow > axios.
   follow-redirects: 1.16.3
   form-data: 4.0.6
+  # GHSA-c6wh-w8c3-cv3g / GHSA-qxr8-q827-836c (glob <14.0.6): dev-only via rimraf.
+  glob: 14.0.7
   lodash: 4.18.1
-  # GHSA-g3hv-75wg-m249 (globparts DoS) needs >=11.0.1. 11.0.7 is the newest
-  # release outside minimumReleaseAge (11.0.8 published 2026-11-11). Dev-only
-  # via typescript-estree and glob.
-  minimatch: 11.0.7
+  # GHSA-g3hv-75wg-m249 / GHSA-cf2h-pxjq-68xw / GHSA-c859-jr93-m5j4 / GHSA-hqmv-qgp3-jx75 /
+  # GHSA-3924-r96c-gp9w (minimatch <11.0.10): dev-only via typescript-estree and glob.
+  minimatch: 11.0.10
   nanoid@<3.3.16: '>=3.3.16'
   nanoid@<3.3.17: '>=3.3.17'
   uuid: 11.1.1
