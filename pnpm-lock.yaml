@@ -31,11 +31,11 @@ importers:
   .:
     devDependencies:
       '@n8n/eslint-plugin-community-nodes':
-        specifier: 1.6.0
-        version: 1.6.0(eslint@10.16.0)(n8n-workflow@2.34.1(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(zod@3.25.76))(typescript@6.0.3)
+        specifier: 1.6.1
+        version: 1.6.1(eslint@10.16.0)(n8n-workflow@2.34.1(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(zod@3.25.76))(typescript@6.0.3)
       '@types/node':
-        specifier: 26.6.11
-        version: 26.6.11
+        specifier: 26.6.12
+        version: 26.6.12
       '@typescript-eslint/parser':
         specifier: 8.75.0
         version: 8.75.0(eslint@10.16.0)(typescript@6.0.3)
@@ -172,8 +172,8 @@ packages:
   '@n8n/errors@0.13.0':
     resolution: {integrity: sha512-hUZ+ePKp2BzJL40OK1+wTVefJkKLy+mjiBT6KsejkXi1HboYoqHruFqeQZivm5PHhX3CZsHa9ZJy2LGHZrpKCQ==}
 
-  '@n8n/eslint-plugin-community-nodes@1.6.0':
-    resolution: {integrity: sha512-ohg6nYfOZdxdugBTI0zr2x41Rx1syqsNmng7XneqOfjkM/UMaSbZ9BddOcwMtPKUfyZBe5SlkM5wejAl29Aurw==}
+  '@n8n/eslint-plugin-community-nodes@1.6.1':
+    resolution: {integrity: sha512-eFD/jmZ7bMsvSU0REdlK0uhYd+rqfZtMwlPFNgRGWHhz+9DEWvpPjEVTzIXKql4spFqiHiUConVzwhTepgDI2g==}
     peerDependencies:
       eslint: 9.29.0
       n8n-workflow: ^2.36.0 || ^3.0.0
@@ -187,8 +187,8 @@ packages:
   '@n8n/utils@1.42.0':
     resolution: {integrity: sha512-w21JBw0bCFbbjqlNqyK7H+oArKz66vN8Ha91KSjD45xVrxZLV3EBra7uvLTtFVHIWkOn0oeW/dphmwnEXt9U6Q==}
 
-  '@n8n/utils@2.6.0':
-    resolution: {integrity: sha512-yhSjHfr8DgmUUHwYw5Fabp6DVxdLzTTNstq+mgejEU+Nj8IkcCpHHSDjqF0davkk2xhcPw4/Rgamf8dmSv1HbQ==}
+  '@n8n/utils@2.6.1':
+    resolution: {integrity: sha512-cicZfAHxKTkYKt9XXO/RnFlVD9EjVNrmfOvaqNqsyVSVtbO3uY666qSxSRHINVrsr1ZdTezUg6T0XvKmjYM4Ag==}
 
   '@opentelemetry/api-logs@0.220.0':
     resolution: {integrity: sha512-CmVa4ImJ+ynfrPMNaAXHET6Bhb44SwzmfyVJFq9ni2jgXJR/l7C6gfVFddNmHP+ZOkP9cf4f9DBe68qVLTHc9w==}
@@ -287,8 +287,8 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@typescript-eslint/parser@8.75.0':
     resolution: {integrity: sha512-mhMAw99nJSrdPR+UWSy7UDvBGpfMGE9hPujCEY1vmYKj4QHos5numYOkRn+5qRmHyKX5LVjBtHVNZZNU+rmHJQ==}
@@ -1319,10 +1319,10 @@ snapshots:
     dependencies:
       callsites: 3.1.0
 
-  '@n8n/eslint-plugin-community-nodes@1.6.0(eslint@10.16.0)(n8n-workflow@2.34.1(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(zod@3.25.76))(typescript@6.0.3)':
+  '@n8n/eslint-plugin-community-nodes@1.6.1(eslint@10.16.0)(n8n-workflow@2.34.1(@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1))(zod@3.25.76))(typescript@6.0.3)':
     dependencies:
       '@n8n/constants': 1.5.0
-      '@n8n/utils': 2.6.0
+      '@n8n/utils': 2.6.1
       '@typescript-eslint/typescript-estree': 8.70.0(typescript@6.0.3)
       '@typescript-eslint/utils': 8.70.0(eslint@10.16.0)(typescript@6.0.3)
       change-case: 5.4.4
@@ -1365,7 +1365,7 @@ snapshots:
       '@n8n/constants': 0.33.0
       nanoid: 6.0.1
 
-  '@n8n/utils@2.6.0':
+  '@n8n/utils@2.6.1':
     dependencies:
       '@n8n/constants': 1.5.0
       jssha: 3.3.1
@@ -1473,7 +1473,7 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -1492,7 +1492,7 @@ snapshots:
 
   '@typescript-eslint/project-service@8.70.0(typescript@6.0.3)':
     dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.70.0(typescript@6.0.3)
+      '@typescript-eslint/tsconfig-utils': 8.75.0(typescript@6.0.3)
       '@typescript-eslint/types': 8.75.0
       debug: 4.4.3
       typescript: 6.0.3
